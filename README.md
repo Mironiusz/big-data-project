@@ -1,4 +1,4 @@
-# BD25_Project_M8_A
+# Big Data Project
 
 ## Sentiment Analysis of Reddit comments
 
