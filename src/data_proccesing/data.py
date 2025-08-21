@@ -12,7 +12,6 @@ Usage:
 - Set INPUT_FILE and OUTPUT_FILE paths.
 - Run: python data.py
 
-[Created: 10.5.2025 by Sara Vesela]
 """
 import json
 import zstandard as zstd  # pip install zstandard
@@ -20,7 +19,7 @@ from pathlib import Path
 import io
 
 # === CONFIGURATION ===
-INPUT_FILE = "/home/sarah/Documents/RC_2019-04.zst"     # Input .zst file (compressed)
+INPUT_FILE = "/downloads/Documents/RC_2019-04.zst"     # Input .zst file (compressed)
 OUTPUT_FILE = "filtered_comments.jsonl"                 # Output file (.jsonl)
 MIN_TIMESTAMP = 1554076800                              # Start of date range (UTC)
 MAX_TIMESTAMP = 1555472130                              # End of date range (UTC)

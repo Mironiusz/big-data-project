@@ -33,7 +33,6 @@ Run Instructions:
 - Place your raw comment file as `labeled_comments.csv` in the same directory
 - Ensure `slang.py` exists and includes a slang mapping dictionary
 - Run: `python this_script.py`
-[Created: 15.5.2025 by Sara Vesela]
 """
 import emoji
 import pandas as pd

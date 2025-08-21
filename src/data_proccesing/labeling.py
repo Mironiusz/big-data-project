@@ -26,7 +26,6 @@ Dependencies:
 
 Run Options:
 - Uncomment the desired function in the `if __name__ == "__main__"` block.
-[Created: 12.5.2025 by Sara Vesela]
 """
 import json
 from vaderSentiment.vaderSentiment import SentimentIntensityAnalyzer

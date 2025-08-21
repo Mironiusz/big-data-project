@@ -120,8 +120,3 @@ docker compose down -v
 # Clean up Docker images
 docker system prune -a
 ```
-
-# Contributors:
-
-- **Veronika Anokhina:** Raw Reddit comment producer implementation, Kafka and Flink infrastructure setup, keyword aggregation logic, Docker Compose setup and Docker containerization for Kafka/Flink services
-- **Sára Veselá** Integration of data cleaning and sentiment labeling processes into Flink streaming, a machine learning model retraining pipeline
