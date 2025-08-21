@@ -1,0 +1,13 @@
+docker compose down -v
+docker compose up -d --build
+
+docker compose logs -f backend
+docker compose logs -f frontend
+
+http://localhost:9021/topic/keyword_responses/allmessages
+http://localhost:5173/
+http://localhost:8081/#/overview
+
+http://52.224.0.84:9021/topic/keyword_responses/allmessages
+http://52.224.0.84:5173/
+http://52.224.0.84:8081/#/overview
